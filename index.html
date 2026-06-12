@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solaris Studio</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <button class="brand" data-route="home" aria-label="Solaris Studio">
+          <span class="brand-mark">SS</span>
+          <span>Solaris Studio</span>
+        </button>
+        <nav class="nav">
+          <button data-route="home" data-nav="home">首頁</button>
+          <button data-route="projects" data-nav="projects">項目廣場</button>
+          <button data-route="market" data-nav="market">提示詞商城</button>
+          <button data-route="creators" data-nav="creators">創作者</button>
+          <button data-route="messages" data-nav="messages">訊息</button>
+          <button data-route="desk" data-nav="desk">工作台</button>
+        </nav>
+        <div class="top-actions">
+          <select class="region-select" id="regionSelect" aria-label="Region">
+            <option value="HK">Hong Kong</option>
+            <option value="CN">Mainland</option>
+            <option value="MO">Macau</option>
+          </select>
+          <div class="lang-switch" aria-label="Language">
+            <button data-lang="zh-Hant">繁</button>
+            <button data-lang="zh-Hans">简</button>
+            <button data-lang="en">EN</button>
+          </div>
+          <button class="ghost" id="openNotifications">通知</button>
+          <button class="primary" id="publishBtn">發布項目</button>
+        </div>
+      </header>
+
+      <main id="view"></main>
+
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <button data-route="home" data-nav="home">首頁</button>
+        <button data-route="projects" data-nav="projects">項目</button>
+        <button data-route="market" data-nav="market">資產</button>
+        <button data-route="messages" data-nav="messages">訊息</button>
+        <button data-route="desk" data-nav="desk">工作台</button>
+      </nav>
+
+      <aside class="drawer" id="drawer" aria-hidden="true">
+        <div class="drawer-panel">
+          <div class="drawer-head">
+            <h2 id="drawerTitle">訂單</h2>
+            <button class="icon-button" id="closeDrawer" aria-label="Close">×</button>
+          </div>
+          <div id="drawerBody"></div>
+        </div>
+      </aside>
+
+      <div class="toast" id="toast"></div>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
